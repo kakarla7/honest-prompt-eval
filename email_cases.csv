@@ -1,0 +1,41 @@
+id,email,correct_label
+e01,"I was charged twice for my March subscription. Please refund the duplicate payment.",billing
+e02,"The app crashes every time I try to upload a PDF larger than 10 MB.",bug
+e03,"Please cancel my subscription effective at the end of this month.",cancellation
+e04,"Cancel? Not yet, but the export button doesn't work and I'm getting annoyed.",bug
+e05,"Can you send me an invoice for last month with our company's VAT number on it?",billing
+e06,"We're moving to a different tool, so please shut down our team account.",cancellation
+e07,"Dark mode makes the text on the settings page unreadable. It's grey on grey.",bug
+e08,"I cancelled in October but was charged again in November. I want that money back.",billing
+e09,"How do I close my account and delete my data?",cancellation
+e10,"I click Save on my profile and nothing happens. No error, nothing.",bug
+e11,"Why did my bill go up from $29 to $39 this month? I never changed my plan.",billing
+e12,"I'd like to end my annual plan early. Is a refund possible?",cancellation
+e13,"The search bar returns results from the wrong workspace.",bug
+e14,"My card was updated but the old card was still billed this morning.",billing
+e15,"I want to stop my plan before it renews next week.",cancellation
+e16,"The cancel subscription button in settings does nothing when I click it.",bug
+e17,"I need a receipt for my annual payment for expense reporting.",billing
+e18,"Since the last update, notifications arrive twice.",bug
+e19,"The price increase is too much for us. Please end our plan, no refund needed.",cancellation
+e20,"The invoice shows 5 seats but we only have 3 users. Can you correct it?",billing
+e21,"Export to CSV produces an empty file when I filter by date.",bug
+e22,"Cancel my trial before it converts to a paid plan.",cancellation
+e23,"Is there a discount if I pay yearly instead of monthly?",billing
+e24,"I can't log in on my phone. It says 'invalid token' even with the right password.",bug
+e25,"Our company is shutting down in January, so we need to terminate our enterprise agreement.",cancellation
+e26,"I was charged a late fee but my payment went through on the due date.",billing
+e27,"The dashboard charts don't load in Safari. Chrome works fine.",bug
+e28,"I tried to find the cancel button in settings but can't. Please cancel for me.",cancellation
+e29,"The coupon code SPRING20 didn't apply at checkout. Can you apply it manually?",billing
+e30,"Dates are showing in the wrong timezone on the calendar view.",bug
+e31,"Can you confirm my cancellation went through? I haven't received an email.",cancellation
+e32,"I see a charge from your company that I don't recognize on my statement.",billing
+e33,"The 'forgot password' email never arrives, I've tried five times.",bug
+e34,"Turn off auto-renewal; I'll let the plan lapse at the end of the year.",cancellation
+e35,"Our finance team wants to pay by bank transfer instead of credit card. How do we set that up?",billing
+e36,"Drag and drop of tasks between columns is broken after the update.",bug
+e37,"We'd like to stop using the service from next quarter. Who do I talk to about ending our plan?",cancellation
+e38,"Please update the billing address on our account to 14 Oak Street, Austin.",billing
+e39,"The mobile app freezes on the loading screen on Android 14.",bug
+e40,"I no longer need the service. What is the process to end my contract?",cancellation
